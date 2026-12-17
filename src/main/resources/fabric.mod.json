@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "tranton_decocraft_depth_fix",
+  "version": "1.0.0",
+  "name": "Decocraft 4.0.4 Depth Pass Fix",
+  "description": "Preserves the depth-only HUD pipeline in Minecraft 26.3 when Decocraft PBR is enabled.",
+  "environment": "client",
+  "mixins": [
+    "tranton_decocraft_depth_fix.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "26.3",
+    "decocraft": "4.0.4",
+    "fabricloader": ">=0.18.2",
+    "java": ">=25"
+  }
+}

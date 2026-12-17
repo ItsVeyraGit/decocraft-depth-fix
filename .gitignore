@@ -1,0 +1,10 @@
+/build/
+*.class
+*.jar
+*.log
+__pycache__/
+.venv/
+.env
+.env.*
+.idea/
+.vscode/
